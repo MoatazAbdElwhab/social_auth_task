@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "321664705500",
+    "project_id": "social-auth-task-1e934",
+    "storage_bucket": "social-auth-task-1e934.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:321664705500:android:35ff2fadc3b8e37006e519",
+        "android_client_info": {
+          "package_name": "com.example.social_auth_task"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "321664705500-dqcei53cf014vi914jitj6noq8b8alne.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.social_auth_task",
+            "certificate_hash": "bc17b4f4cd9ffe56aa519b4ddf4d9b3c1fbc38b3"
+          }
+        },
+        {
+          "client_id": "321664705500-0n33qsthaud7tagtlq2lals7k4pjbumr.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD69f9-MPwfsbNpRUgJsDQUdCM8H-vOGyw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "321664705500-0n33qsthaud7tagtlq2lals7k4pjbumr.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "321664705500-tvbhut71ckt4htt3r97s6o5l22ekhj8q.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.socialAuthTask"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
